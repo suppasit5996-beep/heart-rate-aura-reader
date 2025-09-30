@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Rate Aura Reader - วิเคราะห์ออร่าด้วยวิทยาศาสตร์</title>
+    <meta name="description" content="วิเคราะห์ออร่าจากข้อมูลหัวใจด้วยเทคโนโลจี PPG มาตรฐานสากล - แม่นยำและน่าเชื่อถือ">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="AuraReader">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <!-- Language Selector -->
+            <div class="language-selector">
+                <button class="lang-dropdown-btn" id="langDropdownBtn">
+                    <span class="current-lang-flag" id="currentLangFlag">🇹🇭</span>
+                    <span class="current-lang-text" id="currentLangText">ไทย</span>
+                    <span class="dropdown-arrow">▼</span>
+                </button>
+                <div class="lang-dropdown-menu" id="langDropdownMenu">
+                    <button class="lang-option" data-lang="th">
+                        <span class="flag">🇹🇭</span>
+                        <span class="lang-text">ไทย</span>
+                    </button>
+                    <button class="lang-option" data-lang="en">
+                        <span class="flag">🇺🇸</span>
+                        <span class="lang-text">English</span>
+                    </button>
+                    <button class="lang-option" data-lang="zh">
+                        <span class="flag">🇨🇳</span>
+                        <span class="lang-text">中文</span>
+                    </button>
+                    <button class="lang-option" data-lang="ja">
+                        <span class="flag">🇯🇵</span>
+                        <span class="lang-text">日本語</span>
+                    </button>
+                </div>
+            </div>
+            <h1 class="title" data-i18n="title">
+                <span class="heart-icon">💓</span>
+                Heart Rate Aura Reader
+                <span class="sparkle">✨</span>
+            </h1>
+            <p class="subtitle" data-i18n="subtitle">วิเคราะห์ออร่าด้วยเทคโนโลยี PPG มาตรฐานสากล</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Instructions Section -->
+            <section class="instructions-section">
+                <div class="instructions-card">
+                    <h3 data-i18n="instructions">📋 วิธีการใช้งาน</h3>
+                    <div class="instruction-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <strong data-i18n="step1">เปิดแฟลช</strong><br>
+                                <span data-i18n="step1desc">ตรวจสอบให้แน่ใจว่าแฟลชของมือถือเปิดอยู่</span>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <strong data-i18n="step2">วางนิ้วบนกล้อง</strong><br>
+                                <span data-i18n="step2desc">วางนิ้วชี้ปิดกล้องหลังและแฟลชให้มิดชิด</span>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <strong data-i18n="step3">อยู่นิ่งๆ</strong><br>
+                                <span data-i18n="step3desc">อย่าขยับนิ้วและรอ 15-30 วินาที</span>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <strong data-i18n="step4">ดูผลลัพธ์</strong><br>
+                                <span data-i18n="step4desc">ระบบจะแสดงออร่าและข้อมูลหัวใจ</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tips">
+                        <h4 data-i18n="tips">💡 เคล็ดลับ:</h4>
+                        <ul>
+                            <li data-i18n="tip1">ใช้ในที่แสงไม่จ้าเกินไป</li>
+                            <li data-i18n="tip2">ทำความสะอาดเลนส์กล้องก่อนใช้</li>
+                            <li data-i18n="tip3">หายใจเป็นปกติระหว่างการวัด</li>
+                            <li data-i18n="tip4">หากไม่ได้ผล ลองปรับตำแหน่งนิ้ว</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="compatibility">
+                        <h4 data-i18n="compatibility">📱 รุ่นมือถือที่รองรับ:</h4>
+                        <div class="phone-brands">
+                            <div class="brand-group">
+                                <strong>✅ Android:</strong>
+                                <ul>
+                                    <li>Samsung Galaxy (S20+, Note20+, A52+)</li>
+                                    <li>Oppo (Reno 14, Find X5+, A96+)</li>
+                                    <li>Xiaomi (Mi 11+, Redmi Note 11+)</li>
+                                    <li>Huawei (P40+, Mate 40+)</li>
+                                    <li>OnePlus (8+, Nord 2+)</li>
+                                </ul>
+                            </div>
+                            <div class="brand-group">
+                                <strong>✅ iPhone:</strong>
+                                <ul>
+                                    <li>iPhone 12, 13, 14, 15 (ทุกรุ่น)</li>
+                                    <li>iPhone 11 Pro, 11 Pro Max</li>
+                                    <li>iPhone XS, XS Max, XR</li>
+                                    <li>iPhone X (บางรุ่นอาจไม่เสถียร)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="requirements">
+                            <p><strong data-i18n="requirements">ข้อกำหนด:</strong> กล้องหลัง + แฟลช LED + เบราว์เซอร์ที่รองรับ Camera API</p>
+                            <p><strong data-i18n="notSupported">ไม่รองรับ:</strong> มือถือรุ่นเก่าก่อนปี 2018, มือถือที่ไม่มีแฟลช</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Camera Section -->
+            <section class="camera-section">
+                <div class="container">
+                    <div class="camera-container">
+                        <video id="video" autoplay muted playsinline></video>
+                        <canvas id="canvas" style="display: none;"></canvas>
+                        <div class="camera-overlay">
+                            <div class="finger-guide" data-i18n="fingerGuide">วางนิ้วบนกล้องและแฟลช</div>
+                        </div>
+                    </div>
+                    
+                    <div class="controls">
+                        <button id="startBtn" class="btn-primary" data-i18n="startButton">เริ่มวิเคราะห์ออร่า</button>
+                        <button id="stopBtn" class="btn-secondary" style="display: none;" data-i18n="stopButton">หยุดการวิเคราะห์</button>
+                    </div>
+                    
+                    <div id="status" class="status" data-i18n="loading">กำลังเตรียมกล้อง...</div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <!-- Heart Rate Display -->
+                <div class="heart-rate-display">
+                    <div class="bpm-container">
+                        <div class="bpm-value" id="bpmValue">--</div>
+                        <div class="bpm-label">BPM</div>
+                    </div>
+                    <div class="heart-animation" id="heartAnimation">
+                        <div class="heart">💓</div>
+                    </div>
+                </div>
+
+                <!-- PPG Graph -->
+                <div class="ppg-graph">
+                    <canvas id="ppgCanvas" width="300" height="100"></canvas>
+                    <p class="graph-label">PPG Signal (คลื่นหัวใจ)</p>
+                </div>
+
+                <!-- Aura Display -->
+                <div class="aura-display">
+                    <div class="aura-circle" id="auraCircle">
+                        <div class="aura-inner">
+                            <div class="aura-color" id="auraColor"></div>
+                            <div class="aura-text" id="auraText">กำลังวิเคราะห์...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HRV Analysis -->
+                <div class="hrv-analysis">
+                    <h3>การวิเคราะห์ HRV</h3>
+                    <div class="hrv-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">ความเครียด:</span>
+                            <span class="stat-value" id="stressLevel">--</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">สมดุลใจ:</span>
+                            <span class="stat-value" id="balanceLevel">--</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">พลังงาน:</span>
+                            <span class="stat-value" id="energyLevel">--</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aura Interpretation -->
+                <div class="aura-interpretation">
+                    <h3>ความหมายของออร่า</h3>
+                    <div class="interpretation-text" id="interpretationText">
+                        กำลังวิเคราะห์พลังงานของคุณ...
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button id="saveBtn" class="btn btn-success">
+                        <span class="btn-icon">💾</span>
+                        บันทึกผล
+                    </button>
+                    <button id="shareBtn" class="btn btn-info">
+                        <span class="btn-icon">📤</span>
+                        แชร์ออร่า
+                    </button>
+                    <button id="newReadingBtn" class="btn btn-primary">
+                        <span class="btn-icon">🔄</span>
+                        วัดใหม่
+                    </button>
+                </div>
+            </div>
+
+            <!-- History Section -->
+            <div class="history-section">
+                <h3>ประวัติการวัด</h3>
+                <div class="history-list" id="historyList">
+                    <p class="no-history">ยังไม่มีประวัติการวัด</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>📱 ใช้เทคโนโลยี PPG มาตรฐานสากล | 🔬 ข้อมูลหัวใจแม่นยำ | ⚕️ ไม่ทดแทนการตรวจของแพทย์</p>
+            <div class="footer-note">
+                <p><strong>หมายเหตุ:</strong> แอปนี้ใช้เทคโนโลยี Photoplethysmography (PPG) เหมือนเครื่องวัดออกซิเจนในโรงพยาบาล<br>
+                ผลลัพธ์มีความแม่นยำสูง แต่ควรใช้ร่วมกับการดูแลสุขภาพจากแพทย์</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay" style="display: none;">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>กำลังเชื่อมต่อกล้อง...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

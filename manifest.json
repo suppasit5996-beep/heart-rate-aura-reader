@@ -1,0 +1,25 @@
+{
+    "name": "Heart Rate Aura Reader",
+    "short_name": "AuraReader",
+    "description": "วัดหัวใจจริง แปลงเป็นออร่าสวย - Measure your heart rate and discover your aura",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#667eea",
+    "theme_color": "#667eea",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9InVybCgjZ3JhZGllbnQwX2xpbmVhcl8xXzEpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50MF9saW5lYXJfMV8xIiB4MT0iMCIgeTE9IjAiIHgyPSIxOTIiIHkyPSIxOTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzY2N2VlYSIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3NjRiYTIiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8cGF0aCBkPSJNOTYgNDBDODAgNDAgNjggNTIgNjggNjhDNjggNTIgNTYgNDAgNDAgNDBDMjQgNDAgMTIgNTIgMTIgNjhDMTIgOTYgOTYgMTUyIDk2IDE1MkM5NiAxNTIgMTgwIDk2IDE4MCA2OEMxODAgNTIgMTY4IDQwIDE1MiA0MEMxMzYgNDAgMTI0IDUyIDEyNCA2OEMxMjQgNTIgMTEyIDQwIDk2IDQwWiIgZmlsbD0iI2ZmNmI2YiIvPgo8Y2lyY2xlIGN4PSI5NiIgY3k9Ijc2IiByPSIyNCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjMpIi8+CjwvcGF0aD4KPC9zdmc+",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9InVybCgjZ3JhZGllbnQwX2xpbmVhcl8xXzEpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50MF9saW5lYXJfMV8xIiB4MT0iMCIgeTE9IjAiIHgyPSI1MTIiIHkyPSI1MTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzY2N2VlYSIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3NjRiYTIiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8cGF0aCBkPSJNMjU2IDEwNkMyMTMgMTA2IDE4MSAxMzggMTgxIDE4MUMxODEgMTM4IDE0OSAxMDYgMTA2IDEwNkM2MyAxMDYgMzEgMTM4IDMxIDE4MUMzMSAyNTYgMjU2IDQwNiAyNTYgNDA2QzI1NiA0MDYgNDgxIDI1NiA0ODEgMTgxQzQ4MSAxMzggNDQ5IDEwNiA0MDYgMTA2QzM2MyAxMDYgMzMxIDEzOCAzMzEgMTgxQzMzMSAxMzggMjk5IDEwNiAyNTYgMTA2WiIgZmlsbD0iI2ZmNmI2YiIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyMDMiIHI9IjY0IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMykiLz4KPC9wYXRoPgo8L3N2Zz4=",
+            "sizes": "512x512",
+            "type": "image/svg+xml"
+        }
+    ],
+    "categories": ["health", "lifestyle", "entertainment"],
+    "lang": "th",
+    "dir": "ltr"
+}

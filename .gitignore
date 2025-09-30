@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Build files
+android/
+www/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Installer
+nodejs-installer.msi
+
+# Capacitor
+capacitor.config.json
